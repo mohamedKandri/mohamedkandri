@@ -1,64 +1,27 @@
-# Hi 👋, I'm Simo Kan
+![Simo Kan. I make things.](images/banner.png)
 
-💻 **Full Stack Developer & Cybersecurity Student**  
-🔐 Passionate about secure, scalable software solutions  
-🌱 Always learning new technologies and best practices  
+## Things I like the most
 
----
+[![A night garden of tulips, irises, poppies, lilies, sunflowers and cherry blossom](images/flower-of-the-day.jpg)](https://mohamedkandri.github.io/flower-of-the-day/)
 
-## 🛠️ Programming & Web
+### [Flower of the day](https://github.com/mohamedKandri/flower-of-the-day)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css," />
-</p>
+A garden that grows in your browser. Every flower is made of dots. [Walk through it](https://mohamedkandri.github.io/flower-of-the-day/).
 
-## ⚙️ Frameworks & Platforms
+[![The WebOS desktop with a file explorer, terminal and calculator open](images/webos.png)](https://github.com/mohamedKandri/webos)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flask,django,odoo,nodejs,react,angular,vue" />
-</p>
+### [WebOS](https://github.com/mohamedKandri/webos)
 
-## 🗄️ Databases & DevOps
+A whole operating system in a browser tab.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker" />
-</p>
+### [MacShell](https://github.com/mohamedKandri/mac)
 
-## 🛠️ Tools & Cloud
+I wanted a Mac dock on Windows, so I built one.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,aws,bash,linux,postman" />
-</p>
+### [Vision](https://github.com/mohamedKandri/Vision-ERP)
 
-## 🔒 Cybersecurity Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,nmap,wireshark,burpsuite,metasploit,nessus,snort" />
-</p>
-
-
-
-## 📫 Contact Me
-
-- ✉️ Email: [skandri30@gmail.com](mailto:skandri30@gmail.com)  
-- 🔗 GitHub: [github.com/SimoKan](https://github.com/SimoKan)  
+A full till for one burger shop. Works with no internet at all.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SimoKan&show_icons=true&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SimoKan&layout=compact&theme=dark" />
-</p>
-
----
-
-## 🔥 Fun Facts
-
-- 🏗️ Always building apps and experimenting with new tools  
-- 🌍 Worked in Ukraine for 2 years – love international collaboration  
-- 🤝 Interested in combining Dev + Cybersecurity for secure, scalable solutions
+Right now I'm working on [migration_auditor](https://github.com/mohamedKandri/migration_auditor), which checks what an Odoo upgrade broke.
